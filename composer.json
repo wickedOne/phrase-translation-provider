@@ -30,12 +30,12 @@
         "symfony/translation": "^5.4 || ^6.4.34"
     },
     "require-dev": {
-        "friendsofphp/php-cs-fixer": "^3.95.32",
-        "infection/infection": "^0.35.12",
-        "phpstan/phpstan": "^2.3.7",
-        "phpstan/phpstan-deprecation-rules": "^2.0.6",
-        "phpstan/phpstan-phpunit": "^2.1.4",
-        "phpunit/phpunit": "^13.4.8",
+        "friendsofphp/php-cs-fixer": "^3.95.33",
+        "infection/infection": "^0.35.15",
+        "phpstan/phpstan": "^2.4.0",
+        "phpstan/phpstan-deprecation-rules": "^2.0.7",
+        "phpstan/phpstan-phpunit": "^2.1.7",
+        "phpunit/phpunit": "^13.5.1",
         "roave/security-advisories": "dev-latest"
     },
     "config": {
